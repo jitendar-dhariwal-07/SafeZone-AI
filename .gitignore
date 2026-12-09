@@ -1,0 +1,50 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Environment & Secrets
+.env
+.env.local
+*.local
+
+# Databases & Generated Evidence
+*.db
+*.sqlite
+*.sqlite3
+backend/evidence/
+evidence/
+
+# Model Weights & Private Media
+models/*.pt
+models/*.onnx
+models/*.engine
+sample_data/*.mp4
+sample_data/*.avi
+sample_data/*.mkv
+sample_data/*.mov
+sample_data/uploads/
+sample_data/**/*.mp4
+sample_data/**/*.avi
+sample_data/**/*.mkv
+sample_data/**/*.mov
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+npm-debug.log*
+
+# IDE / OS
+.vscode/*
+.idea/
+.DS_Store
+Thumbs.db

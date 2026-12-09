@@ -1,0 +1,143 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: dark;
+  --sz-primary: #39ff99;
+  --sz-primary-deep: #6d8f63;
+  --sz-secondary: #ffb77d;
+  --sz-error: #ffb4ab;
+  --sz-background: #000000;
+  --sz-surface-lowest: #050605;
+  --sz-surface-low: #0b0d0b;
+  --sz-surface: #101310;
+  --sz-surface-high: #171b17;
+  --sz-outline: #344330;
+  --sz-on-surface: #e0e3e1;
+  --sz-on-surface-variant: #bdc9c6;
+}
+
+body {
+  background-color: var(--sz-background);
+  color: var(--sz-on-surface);
+  font-family: "Ubuntu", Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  margin: 0;
+}
+
+button, input, select, textarea { font: inherit; }
+button, a { -webkit-tap-highlight-color: transparent; }
+::selection { background: var(--sz-primary); color: #003733; }
+::-webkit-scrollbar { width: 8px; height: 8px; }
+::-webkit-scrollbar-track { background: var(--sz-surface-lowest); }
+::-webkit-scrollbar-thumb { background: var(--sz-outline); border-radius: 999px; }
+
+.sz-page {
+  min-height: 100%;
+  animation: sz-enter 380ms cubic-bezier(.16, 1, .3, 1) both;
+}
+
+.sz-card {
+  background: linear-gradient(145deg, rgba(11,13,11,.98), rgba(16,19,16,.98));
+  border: 1px solid var(--sz-outline);
+  border-radius: 16px;
+  box-shadow: 0 14px 35px rgba(0, 0, 0, .10);
+  transition: border-color 180ms ease, transform 180ms cubic-bezier(.22,1,.36,1), background 180ms ease;
+}
+
+.sz-card:hover {
+  border-color: rgba(128, 213, 203, .48);
+}
+
+.sz-kicker {
+  color: var(--sz-on-surface-variant);
+  font-size: 11px;
+  line-height: 16px;
+  letter-spacing: .04em;
+  text-transform: uppercase;
+  font-weight: 700;
+}
+
+.sz-mono {
+  font-family: "Space Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+.sz-primary-button {
+  background: var(--sz-primary);
+  color: #000000;
+  border: 1px solid transparent;
+  border-radius: 999px;
+  transition: transform 180ms cubic-bezier(.22,1,.36,1), filter 180ms ease;
+}
+
+.sz-primary-button:hover { filter: brightness(1.06); }
+.sz-primary-button:active { transform: scale(.96); }
+
+.sz-secondary-button {
+  background: var(--sz-surface);
+  color: var(--sz-on-surface);
+  border: 1px solid var(--sz-outline);
+  border-radius: 999px;
+  transition: transform 180ms cubic-bezier(.22,1,.36,1), border-color 180ms ease;
+}
+
+.sz-secondary-button:hover { border-color: var(--sz-primary); }
+.sz-secondary-button:active { transform: scale(.96); }
+
+.sz-field {
+  background: var(--sz-surface-lowest);
+  border: 1px solid var(--sz-outline);
+  color: var(--sz-on-surface);
+  border-radius: 10px;
+  outline: none;
+}
+
+.sz-field:focus {
+  border-color: var(--sz-primary);
+  box-shadow: 0 0 0 3px rgba(128, 213, 203, .10);
+}
+
+/* Keep older page utility colors aligned with the shared palette. */
+[class*="bg-[#101414]"],
+[class*="bg-[#0b0f0e]"],
+[class*="bg-[#0b0e14]"],
+[class*="bg-[#080a0f]"],
+[class*="bg-[#0f141c]"],
+[class*="bg-[#121722]"] {
+  background-color: #000000 !important;
+}
+
+[class*="bg-[#181c1c]"] { background-color: #0b0d0b !important; }
+[class*="bg-[#1c2020]"] { background-color: #101310 !important; }
+[class*="bg-[#262b2a]"] { background-color: #171b17 !important; }
+[class*="text-[#80d5cb]"],
+[class*="text-[#0f766e]"] { color: var(--sz-primary) !important; }
+[class*="bg-[#80d5cb]"] { background-color: var(--sz-primary) !important; }
+[class*="border-[#3e4947]"],
+[class*="border-slate-800"],
+[class*="border-slate-700"] { border-color: rgba(109, 143, 99, .42) !important; }
+[class*="text-[#003733]"] { color: #000000 !important; }
+
+.text-emerald-400,
+.text-emerald-300 { color: var(--sz-primary) !important; }
+.bg-emerald-600 {
+  background-color: var(--sz-primary) !important;
+  color: #000000 !important;
+}
+.hover\:bg-emerald-500:hover { background-color: #2be889 !important; }
+.bg-emerald-500\/15,
+.bg-emerald-500\/10 { background-color: rgba(57, 255, 153, .12) !important; }
+.border-emerald-500\/25,
+.border-emerald-500\/30 { border-color: rgba(57, 255, 153, .36) !important; }
+.focus\:border-emerald-500:focus { border-color: var(--sz-primary) !important; }
+[class*="bg-[#14532d]"] {
+  background-color: rgba(109, 143, 99, .22) !important;
+}
+
+@keyframes sz-enter {
+  from { opacity: 0; transform: translateY(12px) scale(.994); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+@media (max-width: 767px) {
+  .sz-mobile-hide { display: none; }
+}

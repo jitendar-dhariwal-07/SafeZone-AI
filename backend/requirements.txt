@@ -1,0 +1,20 @@
+fastapi>=0.115.0
+uvicorn[standard]>=0.32.0
+pydantic>=2.10.0
+pydantic-settings>=2.6.0
+sqlalchemy>=2.0.36
+python-dotenv>=1.0.1
+python-jose[cryptography]>=3.3.0
+python-multipart>=0.0.18
+httpx>=0.28.0
+pytest>=8.3.0
+numpy>=2.0.0
+opencv-python-headless>=4.10.0
+onnxruntime>=1.20.0
+psutil>=6.0.0
+PyYAML>=6.0.2
+# Optional for PyTorch / Ultralytics YOLO (.pt) inference:
+# ultralytics>=8.3.0
+# torch>=2.5.0
+# Optional for Supabase PostgreSQL:
+# psycopg2-binary>=2.9.10
